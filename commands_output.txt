@@ -1,0 +1,3 @@
+ls -la~
+ps aux | head -10
+df -headfree -h
